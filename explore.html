@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore | AURELÉ</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Highlight and smooth scrolling -->
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .zone-card {
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+        }
+
+        .zone-card.recommended {
+            outline: 4px solid #94765C;
+            box-shadow: 0 8px 28px rgba(73, 53, 38, 0.25);
+            transform: translateY(-5px);
+        }
+
+        .recommendation-message {
+            text-align: center;
+            color: #493526;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .zone-card.recommended {
+                transform: none;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="container navigation" aria-label="Main navigation">
+
+            <a href="index.html" class="brand-name">AURELÉ</a>
+
+            <div class="navigation-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html" class="active" aria-current="page">Explore</a>
+                <a href="visit.html">Visit Us</a>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+        <section class="page-banner text-center">
+
+            <div class="container">
+
+                <p class="eyebrow">MAKE YOURSELF AT HOME</p>
+
+                <h1>Explore Our Space</h1>
+
+                <p>Three spaces. Different moods. One café.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- THREE CAFÉ ZONES -->
+        <section class="container content-section">
+
+            <div class="row g-4">
+
+                <!-- FOCUS ZONE -->
+                <div class="col-md-4">
+
+                    <article id="focus-zone" class="card zone-card h-100">
+
+                        <img
+                            src="images/focus-zone.webp"
+                            class="card-img-top"
+                            alt="Quiet seating for focused work"
+                        >
+
+                        <div class="card-body">
+
+                            <h2 class="card-title">Focus Zone</h2>
+
+                            <p>
+                                A quieter setting for studying,
+                                reading and individual work.
+                            </p>
+
+                            <ul>
+                                <li>Individual seating</li>
+                                <li>Wi-Fi access</li>
+                                <li>Charging points</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- SOCIAL ZONE -->
+                <div class="col-md-4">
+
+                    <article id="social-zone" class="card zone-card h-100">
+
+                        <img
+                            src="images/social-zone.webp"
+                            class="card-img-top"
+                            alt="Shared tables for conversations"
+                        >
+
+                        <div class="card-body">
+
+                            <h2 class="card-title">Social Zone</h2>
+
+                            <p>
+                                A friendly area for meeting friends
+                                and sharing ideas.
+                            </p>
+
+                            <ul>
+                                <li>Shared tables</li>
+                                <li>Group seating</li>
+                                <li>Conversation-friendly setting</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- LOUNGE ZONE -->
+                <div class="col-md-4">
+
+                    <article id="lounge-zone" class="card zone-card h-100">
+
+                        <img
+                            src="images/lounge-zone.webp"
+                            class="card-img-top"
+                            alt="Relaxed lounge seating"
+                        >
+
+                        <div class="card-body">
+
+                            <h2 class="card-title">Lounge Zone</h2>
+
+                            <p>
+                                A comfortable corner for breaks
+                                and relaxed coffee moments.
+                            </p>
+
+                            <ul>
+                                <li>Soft lounge seating</li>
+                                <li>Relaxed atmosphere</li>
+                                <li>Space to unwind</li>
+                            </ul>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FIND YOUR SPACE -->
+        <section class="selector-section">
+
+            <div class="container narrow-container">
+
+                <div class="text-center section-heading">
+
+                    <p class="eyebrow">A LITTLE HELP CHOOSING</p>
+
+                    <h2>Find Your Space</h2>
+
+                    <p>What would you like to do today?</p>
+
+                </div>
+
+
+                <form id="space-form" class="selector-form">
+
+                    <label for="activity" class="form-label">
+                        Choose an activity
+                    </label>
+
+                    <select id="activity" class="form-select" required>
+
+                        <option value="">Select an activity</option>
+
+                        <option value="study">
+                            Study or read
+                        </option>
+
+                        <option value="work">
+                            Work on my laptop
+                        </option>
+
+                        <option value="meet">
+                            Meet friends or collaborate
+                        </option>
+
+                        <option value="relax">
+                            Relax and enjoy coffee
+                        </option>
+
+                    </select>
+
+
+                    <button type="submit" class="btn btn-aurele mt-3">
+                        Find My Space
+                    </button>
+
+                </form>
+
+
+                <p id="recommendation-message"
+                   class="recommendation-message"
+                   aria-live="polite">
+                </p>
+
+                <p class="small text-muted mt-2">
+                    Your recommendation is based on your chosen activity,
+                    not live seat availability.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SAMPLE MENU -->
+        <section class="container content-section">
+
+            <div class="section-heading text-center">
+
+                <p class="eyebrow">A CUP FOR EVERY MOOD</p>
+
+                <h2>Our Sample Menu</h2>
+
+                <p>
+                    Example menu and prices for this student concept project.
+                </p>
+
+            </div>
+
+
+            <div class="table-responsive">
+
+                <table class="table menu-table">
+
+                    <thead>
+
+                        <tr>
+                            <th scope="col">Drink</th>
+                            <th scope="col">Description</th>
+                            <th scope="col">Sample price</th>
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+                            <td>Latte</td>
+                            <td>Espresso with steamed milk</td>
+                            <td>$5.50</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cappuccino</td>
+                            <td>Espresso, steamed milk and foam</td>
+                            <td>$5.00</td>
+                        </tr>
+
+                        <tr>
+                            <td>Americano</td>
+                            <td>Espresso with hot water</td>
+                            <td>$4.50</td>
+                        </tr>
+
+                        <tr>
+                            <td>Iced Coffee</td>
+                            <td>Chilled coffee served over ice</td>
+                            <td>$5.00</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer text-center">
+
+        <div class="container">
+
+            <h2>AURELÉ</h2>
+
+            <p>Your Space. Your Pace. Your Coffee.</p>
+
+            <p class="copyright">
+                &copy; 2026 AURELÉ.
+                Concept website for educational purposes.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+    <!-- FIND YOUR SPACE INTERACTION -->
+    <script>
+
+        const spaceForm = document.getElementById("space-form");
+
+        spaceForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const activity = document.getElementById("activity").value;
+
+            const recommendationMessage =
+                document.getElementById("recommendation-message");
+
+            const zones = {
+                study: {
+                    id: "focus-zone",
+                    name: "Focus Zone"
+                },
+
+                work: {
+                    id: "focus-zone",
+                    name: "Focus Zone"
+                },
+
+                meet: {
+                    id: "social-zone",
+                    name: "Social Zone"
+                },
+
+                relax: {
+                    id: "lounge-zone",
+                    name: "Lounge Zone"
+                }
+            };
+
+            if (!activity) {
+
+                recommendationMessage.textContent =
+                    "Please choose an activity first.";
+
+                return;
+
+            }
+
+            // Remove the previous highlight
+            document.querySelectorAll(".zone-card").forEach(function(card) {
+
+                card.classList.remove("recommended");
+
+            });
+
+            // Find the recommended zone
+            const recommendation = zones[activity];
+
+            const selectedZone =
+                document.getElementById(recommendation.id);
+
+            // Display the recommendation
+            recommendationMessage.textContent =
+                "We recommend the " + recommendation.name + "! Taking you there now...";
+
+            // Scroll to the recommended zone
+            selectedZone.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+            // Highlight the recommended zone
+            setTimeout(function() {
+
+                selectedZone.classList.add("recommended");
+
+                selectedZone.focus({
+                    preventScroll: true
+                });
+
+            }, 500);
+
+        });
+
+    </script>
+
+</body>
+</html>

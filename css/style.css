@@ -1,0 +1,270 @@
+/* AURELÉ - shared styles for all three pages */
+
+/* 1. Basic page styles */
+:root {
+    --espresso: #493526;
+    --mocha: #94765C;
+    --latte: #C7AE91;
+    --cream: #F1E9DC;
+    --ivory: #FAF8F4;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--espresso);
+    background-color: var(--ivory);
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+p {
+    line-height: 1.75;
+}
+
+/* 2. Header and navigation */
+.site-header {
+    background-color: var(--cream);
+    padding: 16px 0;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-name {
+    color: var(--espresso);
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.navigation-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.navigation-links a {
+    color: var(--espresso);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.navigation-links a:hover,
+.navigation-links a.active {
+    color: var(--mocha);
+}
+
+/* 3. Home page hero */
+.hero-section {
+    padding: 65px 0;
+    background-color: var(--cream);
+}
+
+.eyebrow {
+    color: var(--mocha);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 440px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* 4. Buttons */
+.btn-aurele {
+    display: inline-block;
+    background-color: var(--espresso);
+    color: white;
+    padding: 12px 24px;
+    margin-top: 12px;
+    border: 1px solid var(--espresso);
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.btn-aurele:hover {
+    background-color: var(--mocha);
+    border-color: var(--mocha);
+    color: white;
+}
+
+/* 5. Introduction and general content */
+.intro-section {
+    max-width: 850px;
+    padding: 70px 20px;
+}
+
+.content-section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.page-banner {
+    background-color: var(--cream);
+    padding: 55px 15px;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+}
+
+/* 6. Café zone cards */
+.zones-section {
+    background-color: var(--cream);
+    padding: 60px 0;
+}
+
+.section-heading {
+    margin-bottom: 32px;
+}
+
+.zone-card {
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.zone-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.zone-card .card-body {
+    padding: 22px;
+}
+
+.zone-card h2,
+.zone-card h3 {
+    color: var(--espresso);
+    font-size: 23px;
+}
+
+.explore-link {
+    margin-top: 32px;
+}
+
+/* 7. Activity selector and enquiry form */
+.selector-section {
+    background-color: var(--cream);
+    padding: 60px 15px;
+}
+
+.narrow-container {
+    max-width: 700px;
+}
+
+.selector-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--mocha);
+    box-shadow: 0 0 0 0.2rem rgba(148, 118, 92, 0.18);
+}
+
+.result-box {
+    background-color: white;
+    border-left: 4px solid var(--mocha);
+    padding: 18px;
+    border-radius: 5px;
+}
+
+.menu-table {
+    background-color: white;
+}
+
+/* 8. Visit page map placeholder */
+.map-placeholder {
+    min-height: 190px;
+    background-color: var(--cream);
+    border: 1px dashed var(--mocha);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 9. Footer */
+.site-footer {
+    background-color: var(--espresso);
+    color: white;
+    padding: 35px 0;
+}
+
+.site-footer h2 {
+    font-size: 28px;
+}
+
+.site-footer p {
+    margin-bottom: 8px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* 10. Mobile layout: keep all three navigation links visible */
+@media (max-width: 600px) {
+    .navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navigation-links {
+        width: 100%;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .navigation-links a {
+        font-size: 12px;
+    }
+
+    .hero-section {
+        padding: 38px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 35px;
+    }
+
+    .hero-image {
+        margin-top: 15px;
+    }
+
+    .page-banner h1 {
+        font-size: 34px;
+    }
+
+    .zone-card img {
+        height: 210px;
+    }
+}

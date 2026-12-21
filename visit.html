@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visit Us | AURELÉ</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: #FAF8F4;
+            color: #493526;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .site-header {
+            background-color: #493526;
+            padding: 18px 0;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .brand-name {
+            color: #FAF8F4;
+            font-size: 28px;
+            text-decoration: none;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .navigation-links {
+            display: flex;
+            gap: 22px;
+        }
+
+        .navigation-links a {
+            color: #FAF8F4;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .navigation-links a:hover,
+        .navigation-links a.active {
+            color: #C7AE91;
+        }
+
+        .page-banner {
+            background-color: #F1E9DC;
+            padding: 65px 20px;
+        }
+
+        .eyebrow {
+            color: #94765C;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .page-banner h1 {
+            font-size: 46px;
+            margin: 15px 0;
+        }
+
+        .content-section {
+            padding-top: 65px;
+            padding-bottom: 65px;
+        }
+
+        .section-heading {
+            margin-bottom: 35px;
+        }
+
+        .info-card {
+            background-color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 30px;
+            height: 100%;
+            box-shadow: 0 4px 15px rgba(73, 53, 38, 0.06);
+        }
+
+        .info-card h2 {
+            font-size: 25px;
+            margin-bottom: 18px;
+        }
+
+        .info-card p {
+            line-height: 1.8;
+        }
+
+        .info-card a {
+            color: #94765C;
+            text-decoration: none;
+        }
+
+        .info-card a:hover {
+            text-decoration: underline;
+        }
+
+        .location-box {
+            background-color: #F1E9DC;
+            border-radius: 10px;
+            padding: 45px 25px;
+            text-align: center;
+            min-height: 220px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .location-box h2 {
+            margin-bottom: 15px;
+        }
+
+        .contact-section {
+            background-color: #F1E9DC;
+            padding: 65px 20px;
+        }
+
+        .contact-form {
+            background-color: white;
+            border-radius: 10px;
+            padding: 35px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .form-label {
+            font-weight: 600;
+        }
+
+        .form-control {
+            padding: 12px;
+        }
+
+        .btn-aurele {
+            background-color: #493526;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-aurele:hover {
+            background-color: #94765C;
+            color: white;
+        }
+
+        .site-footer {
+            background-color: #493526;
+            color: white;
+            padding: 35px 0;
+            text-align: center;
+        }
+
+        .site-footer h2 {
+            font-size: 30px;
+        }
+
+        .copyright {
+            font-size: 12px;
+            margin-top: 20px;
+            color: #C7AE91;
+        }
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+
+            .navigation {
+                flex-direction: column;
+            }
+
+            .navigation-links {
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .page-banner {
+                padding: 45px 15px;
+            }
+
+            .page-banner h1 {
+                font-size: 36px;
+            }
+
+            .content-section {
+                padding-top: 40px;
+                padding-bottom: 40px;
+            }
+
+            .contact-form {
+                padding: 22px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header class="site-header">
+
+        <nav class="container navigation" aria-label="Main navigation">
+
+            <a href="index.html" class="brand-name">AURELÉ</a>
+
+            <div class="navigation-links">
+
+                <a href="index.html">Home</a>
+
+                <a href="explore.html">Explore</a>
+
+                <a href="visit.html" class="active"
+                   aria-current="page">Visit Us</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section class="page-banner text-center">
+
+            <p class="eyebrow">WE LOOK FORWARD TO WELCOMING YOU</p>
+
+            <h1>Visit AURELÉ</h1>
+
+            <p>
+                Your favourite space for coffee, work and good company.
+                Come in, find your space and stay awhile.
+            </p>
+
+        </section>
+
+
+        <!-- ADDRESS, HOURS AND CONTACT DETAILS -->
+
+        <section class="container content-section">
+
+            <div class="section-heading text-center">
+
+                <p class="eyebrow">COME SAY HELLO</p>
+
+                <h2>Find Us</h2>
+
+                <p>
+                    Everything you need to plan your visit.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- ADDRESS -->
+
+                <div class="col-md-4">
+
+                    <article class="info-card">
+
+                        <h2>Our Location</h2>
+
+                        <p>
+                            <strong>AURELÉ Lifestyle Café</strong>
+                        </p>
+
+                        <p>
+                            88 Example Street<br>
+                            Singapore 000088
+                        </p>
+
+                        <p class="small text-muted">
+                            Fictional address for this student concept project.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- OPENING HOURS -->
+
+                <div class="col-md-4">
+
+                    <article class="info-card">
+
+                        <h2>Opening Hours</h2>
+
+                        <p>
+                            Monday – Friday<br>
+                            8:00 am – 9:00 pm
+                        </p>
+
+                        <p>
+                            Saturday – Sunday<br>
+                            9:00 am – 10:00 pm
+                        </p>
+
+                        <p class="small text-muted">
+                            Sample opening hours for this concept.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- CONTACT DETAILS -->
+
+                <div class="col-md-4">
+
+                    <article class="info-card">
+
+                        <h2>Get in Touch</h2>
+
+                        <p>
+                            <strong>Telephone</strong><br>
+                            +65 6000 0000
+                        </p>
+
+                        <p>
+                            <strong>Email</strong><br>
+                            <a href="mailto:hello@aurele.example">
+                                hello@aurele.example
+                            </a>
+                        </p>
+
+                        <p class="small text-muted">
+                            Fictional contact details for this project.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOCATION INFORMATION -->
+
+        <section class="container pb-5">
+
+            <div class="location-box">
+
+                <p class="eyebrow">YOUR NEXT COFFEE STOP</p>
+
+                <h2>Make Yourself at Home</h2>
+
+                <p>
+                    Whether you are visiting to study, work,
+                    meet friends or relax, there is a space
+                    waiting for you at AURELÉ.
+                </p>
+
+                <div>
+                    <a href="explore.html" class="btn-aurele">
+                        Explore Our Spaces
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT FORM -->
+
+        <section class="contact-section">
+
+            <div class="text-center section-heading">
+
+                <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+
+                <h2>Send Us a Message</h2>
+
+                <p>
+                    Have a question or want to find out more?
+                    Send us an enquiry.
+                </p>
+
+            </div>
+
+
+            <form class="contact-form"
+                  onsubmit="event.preventDefault(); alert('Thank you for your message! This is a student project demonstration, so your enquiry has not been sent.');">
+
+                <div class="mb-3">
+
+                    <label for="name" class="form-label">
+                        Your Name
+                    </label>
+
+                    <input type="text"
+                           class="form-control"
+                           id="name"
+                           placeholder="Enter your name"
+                           required>
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                           class="form-control"
+                           id="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="subject" class="form-label">
+                        Subject
+                    </label>
+
+                    <select id="subject"
+                            class="form-select"
+                            required>
+
+                        <option value="">Choose a subject</option>
+                        <option>General enquiry</option>
+                        <option>Opening hours</option>
+                        <option>Facilities and spaces</option>
+                        <option>Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="message" class="form-label">
+                        Your Message
+                    </label>
+
+                    <textarea id="message"
+                              class="form-control"
+                              rows="4"
+                              placeholder="Write your message here..."
+                              required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn-aurele">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <h2>AURELÉ</h2>
+
+            <p>Your Space. Your Pace. Your Coffee.</p>
+
+            <p class="copyright">
+                &copy; 2026 AURELÉ.
+                Student concept website for educational purposes.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

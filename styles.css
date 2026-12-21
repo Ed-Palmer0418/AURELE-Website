@@ -1,0 +1,71 @@
+
+/* ===================================
+   AURELÉ - MAIN STYLESHEET
+   =================================== */
+
+/* GENERAL PAGE STYLING */
+body {
+  margin: 0;
+  background-color: #FAF8F4;
+  color: #493526;
+  font-family: 'Inter', sans-serif;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ID SELECTOR - HOME PAGE HERO TITLE */
+#hero-title {
+  font-weight: 600;
+}
+
+/* BRAND NAME */
+.brand-name {
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+/* SMALL SECTION HEADINGS */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* MAIN CONTENT SPACING */
+main {
+  margin-bottom: 20px;
+}
+
+/* IMAGE DISPLAY */
+img {
+  max-width: 100%;
+}
+
+/* FOOTER */
+.site-footer {
+  padding: 35px 0;
+}
+
+/* BUTTON HOVER EFFECT */
+.btn-aurele {
+  transition: background-color 0.3s ease;
+}
+
+/* MOBILE RESPONSIVE LAYOUT */
+@media (max-width: 600px) {
+
+  body {
+      font-size: 15px;
+  }
+
+  h1 {
+      font-size: 36px;
+  }
+
+  img {
+      height: auto;
+  }
+
+}
