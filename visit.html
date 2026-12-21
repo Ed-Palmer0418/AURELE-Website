@@ -16,10 +16,9 @@
           rel="stylesheet">
 
     <!-- Main CSS -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/style.css">
 
     <style>
-
         body {
             margin: 0;
             font-family: 'Inter', sans-serif;
@@ -190,9 +189,7 @@
         }
 
         /* MOBILE RESPONSIVE DESIGN */
-
         @media (max-width: 600px) {
-
             .navigation {
                 flex-direction: column;
             }
@@ -218,44 +215,29 @@
             .contact-form {
                 padding: 22px;
             }
-
         }
-
     </style>
 </head>
 
 <body>
 
     <!-- HEADER AND NAVIGATION -->
-
     <header class="site-header">
-
         <nav class="container navigation" aria-label="Main navigation">
-
             <a href="index.html" class="brand-name">AURELÉ</a>
 
             <div class="navigation-links">
-
                 <a href="index.html">Home</a>
-
                 <a href="explore.html">Explore</a>
-
-                <a href="visit.html" class="active"
-                   aria-current="page">Visit Us</a>
-
+                <a href="visit.html" class="active" aria-current="page">Visit Us</a>
             </div>
-
         </nav>
-
     </header>
-
 
     <main>
 
         <!-- PAGE INTRODUCTION -->
-
         <section class="page-banner text-center">
-
             <p class="eyebrow">WE LOOK FORWARD TO WELCOMING YOU</p>
 
             <h1>Visit AURELÉ</h1>
@@ -264,40 +246,24 @@
                 Your favourite space for coffee, work and good company.
                 Come in, find your space and stay awhile.
             </p>
-
         </section>
 
-
         <!-- ADDRESS, HOURS AND CONTACT DETAILS -->
-
         <section class="container content-section">
-
             <div class="section-heading text-center">
-
                 <p class="eyebrow">COME SAY HELLO</p>
-
                 <h2>Find Us</h2>
-
-                <p>
-                    Everything you need to plan your visit.
-                </p>
-
+                <p>Everything you need to plan your visit.</p>
             </div>
-
 
             <div class="row g-4">
 
                 <!-- ADDRESS -->
-
                 <div class="col-md-4">
-
                     <article class="info-card">
-
                         <h2>Our Location</h2>
 
-                        <p>
-                            <strong>AURELÉ Lifestyle Café</strong>
-                        </p>
+                        <p><strong>AURELÉ Lifestyle Café</strong></p>
 
                         <p>
                             88 Example Street<br>
@@ -307,18 +273,12 @@
                         <p class="small text-muted">
                             Fictional address for this student concept project.
                         </p>
-
                     </article>
-
                 </div>
 
-
                 <!-- OPENING HOURS -->
-
                 <div class="col-md-4">
-
                     <article class="info-card">
-
                         <h2>Opening Hours</h2>
 
                         <p>
@@ -334,18 +294,12 @@
                         <p class="small text-muted">
                             Sample opening hours for this concept.
                         </p>
-
                     </article>
-
                 </div>
 
-
                 <!-- CONTACT DETAILS -->
-
                 <div class="col-md-4">
-
                     <article class="info-card">
-
                         <h2>Get in Touch</h2>
 
                         <p>
@@ -363,22 +317,15 @@
                         <p class="small text-muted">
                             Fictional contact details for this project.
                         </p>
-
                     </article>
-
                 </div>
 
             </div>
-
         </section>
 
-
         <!-- LOCATION INFORMATION -->
-
         <section class="container pb-5">
-
             <div class="location-box">
-
                 <p class="eyebrow">YOUR NEXT COFFEE STOP</p>
 
                 <h2>Make Yourself at Home</h2>
@@ -394,18 +341,12 @@
                         Explore Our Spaces
                     </a>
                 </div>
-
             </div>
-
         </section>
 
-
         <!-- CONTACT FORM -->
-
         <section class="contact-section">
-
             <div class="text-center section-heading">
-
                 <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
 
                 <h2>Send Us a Message</h2>
@@ -414,96 +355,64 @@
                     Have a question or want to find out more?
                     Send us an enquiry.
                 </p>
-
             </div>
-
 
             <form class="contact-form"
                   onsubmit="event.preventDefault(); alert('Thank you for your message! This is a student project demonstration, so your enquiry has not been sent.');">
 
                 <div class="mb-3">
-
-                    <label for="name" class="form-label">
-                        Your Name
-                    </label>
+                    <label for="name" class="form-label">Your Name</label>
 
                     <input type="text"
                            class="form-control"
                            id="name"
                            placeholder="Enter your name"
                            required>
-
                 </div>
 
-
                 <div class="mb-3">
-
-                    <label for="email" class="form-label">
-                        Email Address
-                    </label>
+                    <label for="email" class="form-label">Email Address</label>
 
                     <input type="email"
                            class="form-control"
                            id="email"
                            placeholder="Enter your email"
                            required>
-
                 </div>
 
-
                 <div class="mb-3">
+                    <label for="subject" class="form-label">Subject</label>
 
-                    <label for="subject" class="form-label">
-                        Subject
-                    </label>
-
-                    <select id="subject"
-                            class="form-select"
-                            required>
-
+                    <select id="subject" class="form-select" required>
                         <option value="">Choose a subject</option>
                         <option>General enquiry</option>
                         <option>Opening hours</option>
                         <option>Facilities and spaces</option>
                         <option>Other</option>
-
                     </select>
-
                 </div>
 
-
                 <div class="mb-3">
-
-                    <label for="message" class="form-label">
-                        Your Message
-                    </label>
+                    <label for="message" class="form-label">Your Message</label>
 
                     <textarea id="message"
                               class="form-control"
                               rows="4"
                               placeholder="Write your message here..."
                               required></textarea>
-
                 </div>
-
 
                 <button type="submit" class="btn-aurele">
                     Send Enquiry
                 </button>
-
             </form>
-
         </section>
 
     </main>
 
-
     <!-- FOOTER -->
-
     <footer class="site-footer">
-
         <div class="container">
-
             <h2>AURELÉ</h2>
 
             <p>Your Space. Your Pace. Your Coffee.</p>
@@ -512,16 +421,11 @@
                 &copy; 2026 AURELÉ.
                 Student concept website for educational purposes.
             </p>
-
         </div>
-
     </footer>
 
-
     <!-- BOOTSTRAP JAVASCRIPT -->
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>

@@ -24,6 +24,11 @@ p {
     line-height: 1.75;
 }
 
+/* ID SELECTOR - HOME PAGE HERO TITLE */
+#hero-title {
+    font-weight: 600;
+}
+
 /* 2. Header and navigation */
 .site-header {
     background-color: var(--cream);
@@ -42,6 +47,7 @@ p {
     font-family: 'Playfair Display', serif;
     font-size: 28px;
     font-weight: 700;
+    letter-spacing: 3px;
     text-decoration: none;
 }
 
@@ -75,6 +81,7 @@ p {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
 .hero-text h1 {
@@ -99,6 +106,7 @@ p {
     border: 1px solid var(--espresso);
     border-radius: 4px;
     text-decoration: none;
+    transition: background-color 0.3s ease;
 }
 
 .btn-aurele:hover {
@@ -108,6 +116,10 @@ p {
 }
 
 /* 5. Introduction and general content */
+main {
+    margin-bottom: 20px;
+}
+
 .intro-section {
     max-width: 850px;
     padding: 70px 20px;
@@ -211,7 +223,12 @@ p {
     padding: 20px;
 }
 
-/* 9. Footer */
+/* 9. Images */
+img {
+    max-width: 100%;
+}
+
+/* 10. Footer */
 .site-footer {
     background-color: var(--espresso);
     color: white;
@@ -231,8 +248,12 @@ p {
     margin-top: 18px;
 }
 
-/* 10. Mobile layout: keep all three navigation links visible */
+/* 11. Mobile layout: keep all three navigation links visible */
 @media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
     .navigation {
         flex-direction: column;
         gap: 10px;
@@ -256,8 +277,13 @@ p {
         font-size: 35px;
     }
 
+    h1 {
+        font-size: 36px;
+    }
+
     .hero-image {
         margin-top: 15px;
+        height: auto;
     }
 
     .page-banner h1 {
@@ -266,5 +292,9 @@ p {
 
     .zone-card img {
         height: 210px;
+    }
+
+    img {
+        height: auto;
     }
 }
